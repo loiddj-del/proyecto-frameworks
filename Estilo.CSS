@@ -1,0 +1,118 @@
+body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    nav {
+      background-color: #006847;
+      padding: 12px 20px;
+      border-bottom: 3px solid #2e8b57;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      margin-right: 18px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+header {
+      background-color: #ffffff;
+      padding: 25px 20px;
+      border-bottom: 2px solid #c8e6c9;
+    }
+
+    h1, h2, h3 {
+      color: #006847;
+      margin-top: 0;
+    }
+
+    h1 {
+      border-bottom: 2px solid #006847;
+      padding-bottom: 8px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 20px;
+      box-sizing: border-box;
+    }
+
+section {
+      background-color: #ffffff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border: 1px solid #c8e6c9;
+      border-radius: 6px;
+    }
+
+    article {
+      background-color: #f9fdf9;
+      padding: 15px;
+      margin-top: 12px;
+      margin-bottom: 12px;
+      border-left: 4px solid #006847;
+      border-radius: 4px;
+    }
+
+label {
+      display: block;
+      margin-top: 10px;
+      margin-bottom: 4px;
+      font-weight: bold;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 8px;
+      margin-bottom: 10px;
+      border: 1px solid #81c784;
+      border-radius: 4px;
+      box-sizing: border-box;
+      font-size: 15px;
+    }
+
+    button {
+      background-color: #006847;
+      color: #ffffff;
+      padding: 10px 14px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      width: 100%;
+      font-size: 16px;
+      margin-top: 6px;
+    }
+
+    button:hover {
+      background-color: #004730;
+    }
+
+.result-box {
+      margin-top: 15px;
+      padding: 12px;
+      background-color: #e8f5e9;
+      border: 1px solid #66bb6a;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+
+    footer {
+      background-color: #006847;
+      color: #ffffff;
+      padding: 25px 20px;
+      margin-top: 30px;
+    }
+
+    footer h3, footer p {
+      color: #ffffff;
+    }
