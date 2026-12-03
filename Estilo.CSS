@@ -1,118 +1,149 @@
-body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      margin: 0;
-      padding: 0;
-      background-color: #f0f4f8;
-      color: #333;
-    }
+  body { /* Selecciona todo el cuerpo visible de la página */
+  font-family: Arial, sans-serif; /* Define la tipografía principal del texto */
+  line-height: 1.6; /* Ajusta la altura de línea para facilitar la lectura */
+  margin: 0; /* Quita el margen exterior por defecto del navegador */
+  padding: 0; /* Quita el relleno interior por defecto */
+  background-color: #f0f4f8; /* Aplica un color de fondo gris azulado muy claro */
+  color: #333; /* Define el color gris oscuro para el texto general */
+} /* Cierra las reglas de body */
 
-    nav {
-      background-color: #006847;
-      padding: 12px 20px;
-      border-bottom: 3px solid #2e8b57;
-    }
+nav { /* Selecciona la barra de navegación */
+  background-color: #006847; /* Pinta el fondo de verde institucional */
+  padding: 12px 20px; /* Agrega 12px arriba/abajo y 20px a los lados */
+  border-bottom: 3px solid #2e8b57; /* Agrega un borde inferior verde más claro */
+} /* Cierra las reglas de nav */
 
-    nav a {
-      color: #ffffff;
-      text-decoration: none;
-      margin-right: 18px;
-      font-weight: bold;
-    }
+nav a { /* Selecciona los enlaces dentro de la barra de navegación */
+  color: #ffffff; /* Pone las letras de los enlaces en blanco */
+  text-decoration: none; /* Elimina el subrayado por defecto de los enlaces */
+  margin-right: 18px; /* Separa cada enlace 18px hacia la derecha */
+  font-weight: bold; /* Pone el texto de los enlaces en negritas */
+} /* Cierra las reglas de nav a */
 
-    nav a:hover {
-      text-decoration: underline;
-    }
+nav a:hover { /* Aplica estilos cuando el cursor pasa sobre un enlace del menú */
+  text-decoration: underline; /* Subraya el enlace al pasar el ratón por encima */
+} /* Cierra las reglas de nav a:hover */
 
-header {
-      background-color: #ffffff;
-      padding: 25px 20px;
-      border-bottom: 2px solid #c8e6c9;
-    }
+header { /* Selecciona el encabezado principal */
+  background-color: #ffffff; /* Da un fondo blanco al encabezado */
+  padding: 25px 20px; /* Agrega espacio interno de 25px arriba/abajo y 20px a los lados */
+  border-bottom: 2px solid #c8e6c9; /* Pone una línea inferior en verde pastel */
+} /* Cierra las reglas de header */
 
-    h1, h2, h3 {
-      color: #006847;
-      margin-top: 0;
-    }
+h1, h2, h3 { /* Selecciona los títulos h1, h2 y h3 */
+  color: #006847; /* Pone el texto de esos títulos en verde institucional */
+  margin-top: 0; /* Quita el margen superior por defecto de los títulos */
+} /* Cierra las reglas de h1, h2, h3 */
 
-    h1 {
-      border-bottom: 2px solid #006847;
-      padding-bottom: 8px;
-    }
+h1 { /* Selecciona específicamente el título principal h1 */
+  border-bottom: 2px solid #006847; /* Añade una línea verde debajo del título principal */
+  padding-bottom: 8px; /* Separa el texto 8px de la línea inferior */
+} /* Cierra las reglas de h1 */
 
-    main {
-      max-width: 900px;
-      margin: 20px auto;
-      padding: 0 20px;
-      box-sizing: border-box;
-    }
+main { /* Selecciona el contenedor principal de contenido */
+  max-width: 900px; /* Limita el ancho máximo del contenido a 900px */
+  margin: 20px auto; /* Centra el contenedor horizontalmente y deja 20px arriba/abajo */
+  padding: 0 20px; /* Agrega 20px de espacio a los lados en pantallas pequeñas */
+  box-sizing: border-box; /* Hace que el padding se sume dentro del ancho total */
+} /* Cierra las reglas de main */
 
-section {
-      background-color: #ffffff;
-      padding: 20px;
-      margin-bottom: 20px;
-      border: 1px solid #c8e6c9;
-      border-radius: 6px;
-    }
+section { /* Selecciona cada sección de la página */
+  background-color: #ffffff; /* Da fondo blanco a cada sección */
+  padding: 20px; /* Agrega 20px de espacio interno en todos los lados */
+  margin-bottom: 20px; /* Separa cada sección 20px de la siguiente */
+  border: 1px solid #c8e6c9; /* Dibuja un borde fino en verde claro */
+  border-radius: 6px; /* Redondea las esquinas 6px */
+} /* Cierra las reglas de section */
 
-    article {
-      background-color: #f9fdf9;
-      padding: 15px;
-      margin-top: 12px;
-      margin-bottom: 12px;
-      border-left: 4px solid #006847;
-      border-radius: 4px;
-    }
+article { /* Selecciona los bloques article dentro de las secciones */
+  background-color: #f9fdf9; /* Aplica un fondo blanco con tinte verde muy suave */
+  padding: 15px; /* Agrega 15px de espacio interno */
+  margin-top: 12px; /* Deja 12px de margen superior */
+  margin-bottom: 12px; /* Deja 12px de margen inferior */
+  border-left: 4px solid #006847; /* Crea una franja vertical gruesa en el borde izquierdo */
+  border-radius: 4px; /* Redondea las esquinas 4px */
+} /* Cierra las reglas de article */
 
-label {
-      display: block;
-      margin-top: 10px;
-      margin-bottom: 4px;
-      font-weight: bold;
-    }
+label { /* Selecciona las etiquetas de los campos del formulario */
+  display: block; /* Hace que cada etiqueta ocupe su propia línea */
+  margin-top: 10px; /* Separa la etiqueta 10px de lo que está arriba */
+  margin-bottom: 4px; /* Separa la etiqueta 4px del campo de abajo */
+  font-weight: bold; /* Pone el texto de la etiqueta en negritas */
+} /* Cierra las reglas de label */
 
-    input, select {
-      width: 100%;
-      padding: 8px;
-      margin-bottom: 10px;
-      border: 1px solid #81c784;
-      border-radius: 4px;
-      box-sizing: border-box;
-      font-size: 15px;
-    }
+input, select { /* Selecciona campos de entrada y listas desplegables */
+  width: 100%; /* Hace que ocupen todo el ancho disponible */
+  padding: 8px; /* Da 8px de espacio interno para escribir */
+  margin-bottom: 10px; /* Separa el campo 10px del siguiente elemento */
+  border: 1px solid #81c784; /* Dibuja un borde verde medio */
+  border-radius: 4px; /* Redondea las esquinas 4px */
+  box-sizing: border-box; /* Evita que el padding haga que el campo se desborde */
+  font-size: 15px; /* Define el tamaño de letra en 15px */
+} /* Cierra las reglas de input, select */
 
-    button {
-      background-color: #006847;
-      color: #ffffff;
-      padding: 10px 14px;
-      border: none;
-      border-radius: 4px;
-      cursor: pointer;
-      width: 100%;
-      font-size: 16px;
-      margin-top: 6px;
-    }
+button { /* Selecciona los botones */
+  background-color: #006847; /* Pinta el botón de verde institucional */
+  color: #ffffff; /* Pone el texto del botón en blanco */
+  padding: 10px 14px; /* Da espacio interno de 10px arriba/abajo y 14px a los lados */
+  border: none; /* Elimina el borde por defecto del botón */
+  border-radius: 4px; /* Redondea las esquinas 4px */
+  cursor: pointer; /* Cambia el cursor a una mano al pasar sobre el botón */
+  width: 100%; /* Hace que el botón ocupe todo el ancho */
+  font-size: 16px; /* Define el tamaño de letra en 16px */
+  margin-top: 6px; /* Agrega 6px de separación arriba del botón */
+} /* Cierra las reglas de button */
 
-    button:hover {
-      background-color: #004730;
-    }
+button:hover { /* Aplica estilos al pasar el cursor sobre el botón */
+  background-color: #004730; /* Oscurece el color verde del botón */
+} /* Cierra las reglas de button:hover */
 
-.result-box {
-      margin-top: 15px;
-      padding: 12px;
-      background-color: #e8f5e9;
-      border: 1px solid #66bb6a;
-      border-radius: 4px;
-      font-weight: bold;
-    }
+.result-box { /* Selecciona las cajas de resultados */
+  margin-top: 15px; /* Agrega 15px de margen superior */
+  padding: 12px; /* Da 12px de espacio interno */
+  background-color: #e8f5e9; /* Pinta el fondo de verde muy claro */
+  border: 1px solid #66bb6a; /* Dibuja un borde verde */
+  border-radius: 4px; /* Redondea las esquinas 4px */
+  font-weight: bold; /* Pone el texto del resultado en negritas */
+} /* Cierra las reglas de .result-box */
 
-    footer {
-      background-color: #006847;
-      color: #ffffff;
-      padding: 25px 20px;
-      margin-top: 30px;
-    }
+.marco-imagen { /* Contenedor para centrar la imagen y su pie de foto */
+  text-align: center; /* Centra el contenido dentro del contenedor */
+  margin: 20px 0; /* Agrega 20px arriba y abajo, y 0 a los lados */
+} /* Cierra las reglas de .marco-imagen */
 
-    footer h3, footer p {
-      color: #ffffff;
-    }
+img { /* Estilo principal para las imágenes con contraste */
+  max-width: 100%; /* Evita que la imagen sea más ancha que su contenedor */
+  height: auto; /* Mantiene la proporción original para evitar deformaciones */
+  display: block; /* Convierte la imagen en elemento de bloque */
+  margin: 0 auto; /* Centra la imagen horizontalmente */
+  background-color: #ffffff; /* Crea un marco interno blanco alrededor de la foto */
+  padding: 8px; /* Separa la imagen 8px del borde exterior */
+  border: 3px solid #d97706; /* Aplica un borde ámbar/dorado que contrasta con el verde */
+  border-radius: 12px; /* Redondea las esquinas 12px */
+  box-shadow: 0 8px 18px rgba(0, 104, 71, 0.25); /* Añade sombra difuminada con tinte verde */
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease; /* Suaviza cambios en 0.3s */
+} /* Cierra las reglas de img */
+
+img:hover { /* Efecto al pasar el cursor encima de la imagen */
+  transform: scale(1.02); /* Agranda ligeramente la imagen un 2% */
+  border-color: #b45309; /* Cambia el borde a un tono cobre más oscuro */
+  box-shadow: 0 12px 24px rgba(217, 119, 6, 0.35); /* Cambia la sombra a un resplandor dorado */
+} /* Cierra las reglas de img:hover */
+
+.pie-foto { /* Estilo para el texto debajo de la imagen */
+  margin-top: 8px; /* Separa el texto 8px debajo de la imagen */
+  font-size: 14px; /* Define el tamaño de letra en 14px */
+  color: #92400e; /* Pinta el texto de marrón cálido combinando con el borde */
+  font-weight: bold; /* Pone el texto en negritas */
+} /* Cierra las reglas de .pie-foto */
+
+footer { /* Selecciona el pie de página */
+  background-color: #006847; /* Pinta el fondo del pie de página en verde institucional */
+  color: #ffffff; /* Pone el texto en blanco */
+  padding: 25px 20px; /* Agrega 25px arriba/abajo y 20px a los lados */
+  margin-top: 30px; /* Separa el pie de página 30px del contenido anterior */
+} /* Cierra las reglas de footer */
+
+footer h3, footer p { /* Selecciona títulos y párrafos dentro del footer */
+  color: #ffffff; /* Asegura que el texto sea blanco */
+} /* Cierra las reglas de footer h3, footer p */
