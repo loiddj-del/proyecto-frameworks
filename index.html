@@ -5,161 +5,168 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Problematica con solucion</title>
 
-<link rel="stylesheet" href="Estilo.CSS">
+<link rel="stylesheet" href="Estilo.CSS"> <!-- Llama a una pagina CSS que le da diseño a la pagina -->
 </head>
 <body>
 
-    <nav>
-    <a href="#problema">Problema y Solución</a>
-    <a href="#trivia">Trivia CECyTEM</a>
-    <a href="#promedio">Promedio</a>
-    <a href="#tramites">Trámites</a>
-    <a href="#contacto">Contacto</a>
-  </nav>
+    <nav> <!-- Crea la barra de navegación superior -->
+        <a href="#problema">Problema y Solución</a> <!-- Enlace interno hacia la sección problema -->
+        <a href="#trivia">Trivia CECyTEM</a> <!-- Enlace interno hacia la sección trivia -->
+        <a href="#promedio">Promedio</a> <!-- Enlace interno hacia la sección promedio -->
+        <a href="#tramites">Trámites</a> <!-- Enlace interno hacia la sección tramites -->
+        <a href="#contacto">Contacto</a> <!-- Enlace interno hacia el pie de página contacto -->
+    </nav> <!-- Cierra la barra de navegación nav -->
 
-    <header>
-    <h1>Portal Escolar CECyTEM — Grupo 306</h1>
-    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México • Proyecto Integrador del Módulo Profesional de Programación (Entrega: 04 de diciembre de 2026).</p>
-  </header>
+    <header> <!-- Abre el encabezado principal de la página -->
+        <h1>Portal Escolar CECyTEM — Grupo 306</h1> <!-- Título principal de la página -->
+        <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México • Proyecto Integrador del Módulo Profesional de Programación (Entrega: 04 de diciembre de 2026).</p> <!-- Descripción institucional y fecha -->
+    </header> <!-- Cierra el encabezado header -->
 
-  <main>
+    <main> <!-- Abre el contenedor principal del contenido -->
 
-<section id="problema">
-      <h2>Identificación del Problema y Solución Escolar</h2>
-      <p>En el CECyTEM, los estudiantes de los grupos 306 muchas veces tienen dudas sobre cómo calcular su promedio parcial, qué requisitos piden en Control Escolar o datos básicos de la institución.</p>
+        <section id="problema"> <!-- Crea la primera sección con el identificador problema -->
+            <h2>Identificación del Problema y Solución Escolar</h2> <!-- Subtítulo de la sección -->
+            <p>En el CECyTEM, los estudiantes del grupo 306 muchas veces tienen dudas sobre cómo calcular su promedio parcial, qué requisitos piden en Control Escolar o datos básicos de la institución.</p> <!-- Párrafo introductorio -->
 
-      <article>
-        <h3>Problema Detectado</h3>
-        <p>La información escolar suele estar dispersa y los alumnos no siempre saben rápidamente cuánto necesitan para aprobar un módulo o qué pasos seguir para un trámite común.</p>
-      </article>
+            <div class="marco-imagen"> <!-- Contenedor para centrar la imagen y su pie de foto -->
+                <img src="img/Plantel.jpeg" alt="Plantel CECyTEM"> <!-- Muestra la imagen y su texto alternativo -->
+                <p class="pie-foto">CECyTEM Plantel Metepec</p> <!-- Texto descriptivo debajo de la imagen -->
+            </div> <!-- Cierra el contenedor marco-imagen -->
 
-      <article>
-        <h3>Solución Propuesta</h3>
-        <p>Desarrollar una página web sencilla en HTML, CSS y JavaScript que reúna una trivia institucional, una calculadora de promedio de tres parciales y una guía rápida de trámites del CECyTEM.</p>
-      </article>
-    </section>
+            <article> <!-- Abre un bloque independiente para el problema -->
+                <h3>Problema Detectado</h3> <!-- Título del bloque del problema -->
+                <p>La información escolar suele estar dispersa y los alumnos no siempre saben rápidamente cuánto necesitan para aprobar un módulo o qué pasos seguir para un trámite común.</p> <!-- Explica el problema -->
+            </article> <!-- Cierra el primer article -->
 
+            <article> <!-- Abre un bloque independiente para la solución -->
+                <h3>Solución Propuesta</h3> <!-- Título del bloque de la solución -->
+                <p>Desarrollar una página web sencilla en HTML, CSS y JavaScript que reúna una trivia institucional, una calculadora de promedio de tres parciales y una guía rápida de trámites del CECyTEM.</p> <!-- Explica la solución -->
+            </article> <!-- Cierra el segundo article -->
+        </section> <!-- Cierra la sección problema -->
 
+        <section id="trivia"> <!-- Crea la sección de trivia con el identificador trivia -->
+            <h2>1. Trivia Rápida del CECyTEM</h2> <!-- Título de la trivia -->
+            <p>Pregunta: ¿Cómo se llaman las siglas de nuestra institución en el Estado de México? (Escribe: <strong>CECyTEM</strong>)</p> <!-- Pregunta con palabra clave en negritas -->
 
-<section id="trivia">
-      <h2>1. Trivia Rápida del CECyTEM</h2>
-      <p>Pregunta: ¿Cómo se llaman las siglas de nuestra institución en el Estado de México? (Escribe: <strong>CECyTEM</strong>)</p>
+            <label for="respuesta">Tu respuesta:</label> <!-- Etiqueta vinculada al campo de respuesta -->
+            <input type="text" id="respuesta" placeholder="Escribe aquí tu respuesta"> <!-- Campo de texto para escribir la respuesta -->
 
-      <label for="respuesta">Tu respuesta:</label>
-      <input type="text" id="respuesta" placeholder="Escribe aquí tu respuesta">
+            <button type="button" onclick="res()">Verificar respuesta</button> <!-- Botón que ejecuta la función res() -->
 
-      <button type="button" onclick="res()">Verificar respuesta</button>
+            <div id="resultado" class="result-box">Aquí aparecerá si tu respuesta es correcta o incorrecta.</div> <!-- Caja donde aparece el resultado -->
 
-      <div id="resultado" class="result-box">Aquí aparecerá si tu respuesta es correcta o incorrecta.</div>
-    </section>
+        <div class="marco-imagen"> <!-- Contenedor para centrar la imagen y su pie de foto -->
+                <img src="img/logo.png" alt="Plantel CECyTEM"> <!-- Muestra la imagen y su texto alternativo -->
+                <p class="pie-foto">Logo del CECyTEM </p> <!-- Texto descriptivo debajo de la imagen -->
+            </div>
 
+        </section> <!-- Cierra la sección trivia -->
 
-<section id="promedio">
-      <h2>2. Calculadora de Promedio de los 3 Parciales</h2>
-      <p>Escribe tus calificaciones del 0 al 10 para saber tu promedio y si apruebas (mínimo 6.0).</p>
+        <section id="promedio"> <!-- Crea la sección de calculadora de promedio -->
+            <h2>2. Calculadora de Promedio de los 3 Parciales</h2> <!-- Título de la calculadora -->
+            <p>Escribe tus calificaciones del 0 al 10 para saber tu promedio y si apruebas (mínimo 6.0).</p> <!-- Instrucciones de uso -->
 
-      <label for="parcial1">Parcial 1:</label>
-      <input type="number" id="parcial1" min="0" max="10" step="0.1" placeholder="Ej. 8.0">
+            <label for="parcial1">Parcial 1:</label> <!-- Etiqueta para el primer parcial -->
+            <input type="number" id="parcial1" min="0" max="10" step="0.1" placeholder="Ej. 8.0"> <!-- Campo numérico para parcial 1 -->
 
-      <label for="parcial2">Parcial 2:</label>
-      <input type="number" id="parcial2" min="0" max="10" step="0.1" placeholder="Ej. 7.5">
+            <label for="parcial2">Parcial 2:</label> <!-- Etiqueta para el segundo parcial -->
+            <input type="number" id="parcial2" min="0" max="10" step="0.1" placeholder="Ej. 7.5"> <!-- Campo numérico para parcial 2 -->
 
-      <label for="parcial3">Parcial 3:</label>
-      <input type="number" id="parcial3" min="0" max="10" step="0.1" placeholder="Ej. 8.5">
+            <label for="parcial3">Parcial 3:</label> <!-- Etiqueta para el tercer parcial -->
+            <input type="number" id="parcial3" min="0" max="10" step="0.1" placeholder="Ej. 8.5"> <!-- Campo numérico para parcial 3 -->
 
-      <button type="button" onclick="calcularPromedio()">Calcular promedio</button>
+            <button type="button" onclick="calcularPromedio()">Calcular promedio</button> <!-- Botón que llama a calcularPromedio() -->
 
-      <div id="resultadoPromedio" class="result-box">Aquí aparecerá tu promedio final.</div>
-    </section>
+            <div id="resultadoPromedio" class="result-box">Aquí aparecerá tu promedio final.</div> <!-- Caja donde se muestra el promedio -->
+        <div class="marco-imagen"> <!-- Contenedor para centrar la imagen y su pie de foto -->
+                <img src="img/ejemboleta.png" alt="Plantel CECyTEM"> <!-- Muestra la imagen y su texto alternativo -->
+                <p class="pie-foto">Ejemplo Boleta</p> <!-- Texto descriptivo debajo de la imagen -->
+            </div>
 
+        </section> <!-- Cierra la sección promedio -->
 
+        <section id="tramites"> <!-- Crea la sección de guía de trámites -->
+            <h2>3. Guía Rápida de Trámites Escolares del CECyTEM</h2> <!-- Título de la sección de trámites -->
+            <p>Selecciona un trámite para consultar sus requisitos básicos:</p> <!-- Indicación para elegir un trámite -->
 
-<section id="tramites">
-      <h2>3. Guía Rápida de Trámites Escolares del CECyTEM</h2>
-      <p>Selecciona un trámite para consultar sus requisitos básicos:</p>
+            <label for="tramiteSelect">Elige un trámite:</label> <!-- Etiqueta vinculada a la lista desplegable -->
+            <select id="tramiteSelect"> <!-- Lista desplegable de trámites -->
+                <option value="">-- Selecciona una opción --</option> <!-- Opción inicial vacía -->
+                <option value="constancia">Constancia de Estudios</option> <!-- Opción de constancia de estudios -->
+                <option value="credencial">Reposición de Credencial Escolar</option> <!-- Opción de reposición de credencial -->
+                <option value="seguro">Seguro Facultativo (IMSS)</option> <!-- Opción de seguro facultativo -->
+                <option value="justificante">Justificante de Faltas</option> <!-- Opción de justificante de faltas -->
+            </select> <!-- Cierra la lista desplegable -->
 
-      <label for="tramiteSelect">Elige un trámite:</label>
-      <select id="tramiteSelect">
-        <option value="">-- Selecciona una opción --</option>
-        <option value="constancia">Constancia de Estudios</option>
-        <option value="credencial">Reposición de Credencial Escolar</option>
-        <option value="seguro">Seguro Facultativo (IMSS)</option>
-        <option value="justificante">Justificante de Faltas</option>
-      </select>
+            <button type="button" onclick="mostrarTramite()">Ver información del trámite</button> <!-- Botón que llama a mostrarTramite() -->
 
-      <button type="button" onclick="mostrarTramite()">Ver información del trámite</button>
+            <div id="resultadoTramite" class="result-box">Selecciona un trámite y presiona el botón para ver los detalles.</div> <!-- Caja donde se muestra el trámite -->
+            <div class="marco-imagen"> <!-- Contenedor para centrar la imagen y su pie de foto -->
+                <img src="img/Ejemplo FUB.jpeg" alt="Plantel CECyTEM"> <!-- Muestra la imagen y su texto alternativo -->
+                <p class="pie-foto"> Ejemplo de entrega de FUB</p> <!-- Texto descriptivo debajo de la imagen -->
+            </div>
 
-      <div id="resultadoTramite" class="result-box">Selecciona un trámite y presiona el botón para ver los detalles.</div>
-    </section>
+        </section> <!-- Cierra la sección tramites -->
 
-  </main>
+    </main> <!-- Cierra el contenedor principal main -->
 
+    <footer id="contacto"> <!-- Abre el pie de página con el identificador contacto -->
+        <h3>Datos de Contacto y Derechos Institucionales</h3> <!-- Título del pie de página -->
+        <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México (CECyTEM) • Módulo Profesional de Programación (Grupo 306).</p> <!-- Información del módulo y grupos -->
+        <p>Correo de contacto: contacto@cecytem-proyecto306.edu.mx • Teléfono: (722) 275 3915 • Estado de México.</p> <!-- Datos de contacto -->
+        <p>Hecho en México, CECyTEM, todos los derechos reservados 2026. Proyecto Integrador — Entrega: 04 de diciembre de 2026.</p> <!-- Derechos reservados y fecha -->
+    </footer> <!-- Cierra el pie de página footer -->
 
+    <script> //!-- Abre el bloque de código JavaScript -->
+        function res() { //!-- Declara la función res para validar la trivia -->
+            var respuesta = document.getElementById("respuesta"); //Obtiene el campo de texto de respuesta 
+            var resultado = document.getElementById("resultado"); //!-- Obtiene la caja donde se mostrará el resultado -->
 
-<footer id="contacto">
-    <h3>Datos de Contacto y Derechos Institucionales</h3>
-    <p>Colegio de Estudios Científicos y Tecnológicos del Estado de México (CECyTEM) • Módulo Profesional de Programación (Grupos 305 y 306).</p>
-    <p>Correo de contacto: contacto@cecytem-proyecto305-306.edu.mx • Teléfono: (722) 000-0000 • Estado de México.</p>
-    <p>Hecho en México, CECyTEM, todos los derechos reservados 2026. Proyecto Integrador — Entrega: 04 de diciembre de 2026.</p>
-  </footer>
+            if (respuesta.value === "CECyTEM" || respuesta.value === "cecytem" || respuesta.value === "Cecytem") { //!-- Verifica si coincide con alguna variante válida -->
+                resultado.innerHTML = "Correcto: La institución es el CECyTEM."; //!-- Muestra mensaje de respuesta correcta -->
+            } else { <!-- Si no coincide con ninguna variante -->
+                resultado.innerHTML = "Incorrecto: Intenta escribir CECyTEM."; //!-- Muestra mensaje de respuesta incorrecta -->
+            } //!-- Cierra el condicional if/else -->
+        } //!-- Cierra la función res -->
 
+        function calcularPromedio() { //!-- Declara la función calcularPromedio -->
+            var p1 = parseFloat(document.getElementById("parcial1").value); //!-- Convierte a número decimal el parcial 1 -->
+            var p2 = parseFloat(document.getElementById("parcial2").value); //!-- Convierte a número decimal el parcial 2 -->
+            var p3 = parseFloat(document.getElementById("parcial3").value); //!-- Convierte a número decimal el parcial 3 -->
+            var cajaPromedio = document.getElementById("resultadoPromedio"); //!-- Obtiene la caja de resultado del promedio -->
 
+            if (isNaN(p1) || isNaN(p2) || isNaN(p3)) { //!-- Comprueba si falta alguna calificación o no es número -->
+                cajaPromedio.innerHTML = "Por favor escribe las tres calificaciones."; //!-- Solicita ingresar los tres datos -->
+            } else { //!-- Si las tres calificaciones son válidas -->
+                var prom = (p1 + p2 + p3) / 3; //!-- Calcula el promedio de los tres parciales -->
+                var promRedondeado = prom.toFixed(1); //!-- Redondea el promedio a un decimal -->
 
+                if (prom >= 6.0) { //!-- Evalúa si el promedio es mayor o igual a 6.0 -->
+                    cajaPromedio.innerHTML = "Tu promedio es " + promRedondeado + " — Aprobado."; //!-- Muestra promedio y estado aprobado -->
+                } else { <!-- Si el promedio es menor a 6.0 -->
+                    cajaPromedio.innerHTML = "Tu promedio es " + promRedondeado + " — Reprobado (se necesita mínimo 6.0)."; //!-- Muestra promedio y estado reprobado -->
+                } //!-- Cierra el condicional de aprobación -->
+            } //!-- Cierra el condicional de validación numérica -->
+        } //!-- Cierra la función calcularPromedio -->
 
-<script>
-    
-    function res() {
-      var respuesta = document.getElementById("respuesta");
-      var resultado = document.getElementById("resultado");
+        function mostrarTramite() { //!-- Declara la función mostrarTramite -->
+            var seleccion = document.getElementById("tramiteSelect").value; //!-- Obtiene el valor seleccionado en la lista -->
+            var cajaTramite = document.getElementById("resultadoTramite"); //!-- Obtiene la caja donde se mostrará la información -->
 
-      if (respuesta.value === "CECyTEM" || respuesta.value === "cecytem" || respuesta.value === "Cecytem") {
-        resultado.innerHTML = "Correcto: La institución es el CECyTEM.";
-      } else {
-        resultado.innerHTML = "Incorrecto: Intenta escribir CECyTEM.";
-      }
-    }
+            if (seleccion === "constancia") { //!-- Si eligió constancia -->
+                cajaTramite.innerHTML = "Constancia de Estudios: Solicítala en Control Escolar con tu matrícula y pago correspondiente."; //!-- Muestra requisitos de constancia -->
+            } else if (seleccion === "credencial") { //!-- Si eligió credencial -->
+                cajaTramite.innerHTML = "Reposición de Credencial Escolar: Acude a Control Escolar con comprobante de pago y fotografía reciente."; //!-- Muestra requisitos de credencial -->
+            } else if (seleccion === "seguro") { //!-- Si eligió seguro -->
+                cajaTramite.innerHTML = "Seguro Facultativo (IMSS): Entrega tu número de Seguro Social (NSS) y CURP actualizada en Control Escolar."; //!-- Muestra requisitos de seguro -->
+            } else if (seleccion === "justificante") { //!-- Si eligió justificante -->
+                cajaTramite.innerHTML = "Justificante de Faltas: Preséntalo con tu tutor o en Orientación Escolar junto con el comprobante médico o motivo."; //!-- Muestra requisitos de justificante -->
+            } else { <!-- Si no eligió ninguna opción válida -->
+                cajaTramite.innerHTML = "Por favor elige un trámite de la lista."; //!-- Pide seleccionar un trámite -->
+            } //!-- Cierra la cadena de condiciones -->
+        } //!-- Cierra la función mostrarTramite -->
+    </script> <!-- Cierra el bloque JavaScript -->
 
-
-
-function calcularPromedio() {
-      var p1 = parseFloat(document.getElementById("parcial1").value);
-      var p2 = parseFloat(document.getElementById("parcial2").value);
-      var p3 = parseFloat(document.getElementById("parcial3").value);
-      var cajaPromedio = document.getElementById("resultadoPromedio");
-
-      if (isNaN(p1) || isNaN(p2) || isNaN(p3)) {
-        cajaPromedio.innerHTML = "Por favor escribe las tres calificaciones.";
-      } else {
-        var prom = (p1 + p2 + p3) / 3;
-        var promRedondeado = prom.toFixed(1);
-
-        if (prom >= 6.0) {
-          cajaPromedio.innerHTML = "Tu promedio es " + promRedondeado + " — Aprobado.";
-        } else {
-          cajaPromedio.innerHTML = "Tu promedio es " + promRedondeado + " — Reprobado (se necesita mínimo 6.0).";
-        }
-      }
-    }
-
-
-
-function mostrarTramite() {
-      var seleccion = document.getElementById("tramiteSelect").value;
-      var cajaTramite = document.getElementById("resultadoTramite");
-
-      if (seleccion === "constancia") {
-        cajaTramite.innerHTML = "Constancia de Estudios: Solicítala en Control Escolar con tu matrícula y pago correspondiente.";
-      } else if (seleccion === "credencial") {
-        cajaTramite.innerHTML = "Reposición de Credencial Escolar: Acude a Control Escolar con comprobante de pago y fotografía reciente.";
-      } else if (seleccion === "seguro") {
-        cajaTramite.innerHTML = "Seguro Facultativo (IMSS): Entrega tu número de Seguro Social (NSS) y CURP actualizada en Control Escolar.";
-      } else if (seleccion === "justificante") {
-        cajaTramite.innerHTML = "Justificante de Faltas: Preséntalo con tu tutor o en Orientación Escolar junto con el comprobante médico o motivo.";
-      } else {
-        cajaTramite.innerHTML = "Por favor elige un trámite de la lista.";
-      }
-    }
-  </script>
 
 </body>
 </html>
